@@ -1,0 +1,33 @@
+AI Developer — Job Description
+
+We are looking for an AI Developer to join our engineering team, working on
+AI-powered analytics and automation products.
+
+Responsibilities:
+- Design and build data pipelines and dashboards using Python and Pandas
+- Develop and integrate AI/ML models for image analysis and computer vision tasks
+- Write efficient SQL queries for data extraction, transformation, and reporting
+- Work with APIs (including LLM APIs such as OpenAI) to build intelligent
+  features like retrieval-augmented generation (RAG) systems
+- Collaborate with cross-functional teams to translate business requirements
+  into technical solutions
+- Debug and optimize existing Python applications for performance
+
+Required Skills:
+- Strong proficiency in Python and object-oriented programming
+- Hands-on experience with SQL (joins, subqueries, window functions)
+- Experience with Pandas, NumPy for data analysis and preprocessing
+- Familiarity with computer vision libraries such as OpenCV, YOLO
+- Understanding of REST APIs and integrating third-party AI/ML services
+- Experience with Flask or Streamlit for building lightweight web applications
+- Knowledge of embeddings, vector similarity, and RAG-based retrieval systems is a plus
+
+Good to Have:
+- Experience with OCR tools like Pytesseract
+- Exposure to NLP techniques (TF-IDF, embeddings, multilingual text processing)
+- Experience building end-to-end AI products, from data ingestion to deployment
+
+Qualifications:
+- MCA / B.Tech / M.Tech in Computer Science, AI, Data Science, or related field
+- 0-2 years of experience (freshers with strong project experience welcome)
+- Strong problem-solving skills and ability to explain technical decisions clearly

@@ -1,0 +1,37 @@
+Ananya Sharma
+ananya.sharma@email.com | +91-9876543210 | Bengaluru, India
+
+Summary
+Aspiring AI Developer with hands-on project experience in Python, machine learning,
+and computer vision. Strong foundation in data structures and SQL.
+
+Skills
+Python, SQL, Pandas, NumPy, OpenCV, YOLOv8, Flask, Streamlit, Git, Scikit-learn
+
+Education
+B.Tech in Computer Science, RVCE Bengaluru, 2024
+CGPA: 8.4/10
+
+Projects
+Smart Attendance System using Face Recognition
+- Built a face recognition based attendance system using OpenCV and Python.
+- Used a pretrained face embedding model to match faces against a database of students.
+- Stored attendance records in SQLite and generated daily reports using Pandas.
+
+AI Resume Screener
+- Built a Streamlit app that parses resumes (PDF/DOCX) and scores them against a
+  job description using TF-IDF similarity.
+- Implemented a RAG-based question generator using OpenAI embeddings and cosine
+  similarity to suggest interview questions relevant to the candidate's skills.
+
+Traffic Sign Detection
+- Trained a YOLOv8 model to detect and classify traffic signs from dashcam footage.
+- Used OpenCV for frame extraction and preprocessing.
+
+Experience
+Data Analyst Intern, BrightWave Analytics (6 months)
+- Cleaned and analyzed sales data using Pandas and SQL.
+- Built dashboards in Excel and Power BI for weekly stakeholder reporting.
+
+Certifications
+- Python for Data Science, Coursera

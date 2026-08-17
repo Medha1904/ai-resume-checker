@@ -1,0 +1,28 @@
+Rohan Verma
+rohan.verma@email.com | +91-9123456780 | Pune, India
+
+Objective
+Looking for an opportunity in software development where I can apply my
+programming skills and grow in a fast-paced environment.
+
+Skills
+Java, HTML, CSS, JavaScript, basic SQL, MS Excel
+
+Education
+BCA, Pune University, 2023
+
+Projects
+College Management System
+- Built a basic college management system using Java and MySQL as a college project.
+- Implemented login, student records, and grade management features.
+
+Portfolio Website
+- Created a personal portfolio website using HTML, CSS, and JavaScript.
+
+Experience
+Freelance Web Developer (part-time, 4 months)
+- Built simple static websites for two small local businesses using HTML/CSS.
+
+Extra-curricular
+- Volunteered in college tech fest organizing committee.
+- Participated in an inter-college coding competition (did not place).
